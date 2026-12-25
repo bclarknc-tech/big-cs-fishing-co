@@ -29,3 +29,6 @@ exclude:
   - "Creative & Media/Bigger TY Card - White.png"
   - "Creative & Media/thank-you-card.png"
   - "Creative & Media/thank-you-card-preview.jpg"
+  - assets/originals
+  - assets/logo.png
+  - assets/logo-clean.png
