@@ -1,0 +1,31 @@
+# GitHub Pages uses Jekyll for this site. These paths stay in the repo
+# and are left out of the published site.
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - .git/
+  - .gitignore
+  - .assetsignore
+  - Amazon Templates
+  - Archive
+  - "GS1 & Barcodes"
+  - "Marketing & PPC"
+  - DEPLOY.md
+  - source_logo_rgb.jpg
+  - worker
+  - _render_card.py
+  - _standardize.py
+  - "Creative & Media/AMAZON_IMAGES_UPLOAD.zip"
+  - "Creative & Media/AMAZON_UPC_IMAGES_UPLOAD.zip"
+  - "Creative & Media/Bigger TY Card.png"
+  - "Creative & Media/Bigger TY Card - White.png"
+  - "Creative & Media/thank-you-card.png"
+  - "Creative & Media/thank-you-card-preview.jpg"
