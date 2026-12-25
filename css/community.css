@@ -96,6 +96,7 @@ fieldset { border: 0; margin: 8px 0; padding: 0; }
 .write-review { display: inline-block; margin-top: 8px; color: var(--gold); font-family: var(--font-sub); text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; text-decoration: none; }
 .community footer { padding: 28px 0 56px; text-align: center; color: var(--cream-dim); }
 .community footer a { color: var(--gold); }
+.community footer .social { display: flex; justify-content: center; gap: 18px; margin: 10px 0; }
 
 @media (max-width: 768px) {
   .wrap { padding: 0 16px; }
