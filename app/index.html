@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EDLXLRNFGV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EDLXLRNFGV');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "1007oxo37iz");
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Free Fishing Conditions App: Tides, Wind &amp; Best Times | Big C's</title>
+<meta name="description" content="Free fishing conditions app for anglers: NOAA tides, NWS wind and weather, sunrise, moon phase, and a simple best-times guide. Add it to your home screen.">
+<link rel="canonical" href="https://bigcsfishing.com/app/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#00121d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fish Conditions">
+<meta name="mobile-web-app-capable" content="yes">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Big C's Fishing Co.">
+<meta property="og:title" content="Free Fishing Conditions App: Tides, Wind &amp; Best Times | Big C's">
+<meta property="og:description" content="Free fishing conditions app for anglers: NOAA tides, NWS wind and weather, sunrise, moon phase, and a simple best-times guide. Add it to your home screen.">
+<meta property="og:url" content="https://bigcsfishing.com/app/">
+<meta property="og:image" content="https://bigcsfishing.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Fishing Conditions App: Tides, Wind &amp; Best Times | Big C's">
+<meta name="twitter:description" content="Free fishing conditions app for anglers: NOAA tides, NWS wind and weather, sunrise, moon phase, and a simple best-times guide. Add it to your home screen.">
+<meta name="twitter:image" content="https://bigcsfishing.com/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <img src="../assets/logo-560.webp" alt="Big C's Fishing Company logo" width="40" height="40">
+    <strong>BIG C'S</strong>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Free for anglers</p>
+    <h1>Fishing conditions</h1>
+    <p class="lede">Tides, wind, weather, sun, and moon for the spot you pick. A fun guide for planning a trip, not a promise of a bite.</p>
+  </section>
+
+  <section class="card" id="spot-card">
+    <h2>Pick a spot</h2>
+    <div class="row">
+      <button type="button" id="locate-btn">Use my location</button>
+    </div>
+    <p class="hint">We'll ask before using your location. It stays in this browser.</p>
+    <form id="spot-form">
+      <label for="spot-query">Place or lat, lon</label>
+      <div class="row">
+        <input id="spot-query" name="q" type="search" placeholder="Oak Island NC or 33.92, -78.16" autocomplete="off">
+        <button type="submit">Find spot</button>
+      </div>
+    </form>
+    <p id="spot-status" class="spot-now muted">No spot yet. Pick one to see today's conditions.</p>
+    <div id="fav-row" class="chips" hidden></div>
+    <button type="button" class="ghost" id="save-fav" hidden>Save this spot</button>
+  </section>
+
+  <section class="card" id="preview-card" hidden>
+    <h2>Today at a glance</h2>
+    <div id="preview-alerts"></div>
+    <div class="stats" id="preview-stats"></div>
+    <p class="muted" id="preview-note"></p>
+  </section>
+
+  <section class="card gate" id="gate-card" hidden>
+    <h2>Unlock the full app</h2>
+    <p>Enter your email to unlock the full app. We only store it. No spam.</p>
+    <form id="gate-form">
+      <label for="gate-email">Email</label>
+      <input id="gate-email" name="email" type="email" required autocomplete="email" inputmode="email">
+      <input class="hp" id="gate-website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="hint">See the <a href="../privacy.html">privacy policy</a>.</p>
+      <button type="submit" id="gate-submit">Unlock</button>
+    </form>
+    <p id="gate-msg" hidden></p>
+  </section>
+
+  <div id="full-app" hidden>
+    <section class="card" id="install-card" hidden>
+      <h2>Add to home screen</h2>
+      <p id="install-copy" class="muted">Keep this app one tap away on the water.</p>
+      <button type="button" id="install-btn" hidden>Install app</button>
+    </section>
+
+    <section class="card">
+      <h2>Best times to fish</h2>
+      <p class="muted">Poor, Fair, Good, or Great, plus the windows that scored well. Fun guide only.</p>
+      <div class="days" id="rating-days"></div>
+      <details>
+        <summary>How this is rated</summary>
+        <p class="muted">Each day starts in the middle. We add points for major periods around moon overhead and moon underfoot, minor periods around moonrise and moonset, and dawn or dusk. A nearby tide change adds a bit more. Strong wind pulls the score down. If we have a pressure trend from the National Weather Service, a falling glass gives a small bump. New and full moon add a little. Then we map the score to Poor, Fair, Good, or Great. This is a simple solunar-style guide. It does not promise a catch.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Tides</h2>
+      <div id="tides-body"><p class="muted">Pick a spot to load tides.</p></div>
+    </section>
+
+    <section class="card">
+      <h2>Weather and wind</h2>
+      <div id="weather-body"><p class="muted">Pick a spot to load the forecast.</p></div>
+    </section>
+
+    <section class="card">
+      <h2>Sun and moon</h2>
+      <div id="astro-body"><p class="muted">Pick a spot to see sun and moon times.</p></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>From Big C's</h2>
+    <div class="links">
+      <a href="https://www.amazon.com/dp/B0HLVM7LZN" target="_blank" rel="noopener">Waterproof fishing knot guide card on Amazon</a>
+      <a href="https://www.amazon.com/s?k=Big+C%27s+Fishing+Company" target="_blank" rel="noopener">Shop Big C's Fishing on Amazon</a>
+      <a href="../">Back to the Big C's home page</a>
+    </div>
+  </section>
+
+  <p class="foot">Conditions come from NOAA and the National Weather Service. <a href="../privacy.html">Privacy</a> · <a href="../">Home</a></p>
+</main>
+
+<script src="suncalc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
